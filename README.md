@@ -1,1 +1,1 @@
-# quant-analyst
+# Quant & Risk
